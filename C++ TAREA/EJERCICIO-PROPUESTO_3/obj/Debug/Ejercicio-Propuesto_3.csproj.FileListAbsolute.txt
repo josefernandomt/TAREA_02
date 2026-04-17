@@ -1,0 +1,7 @@
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio-Propuesto_3\bin\Debug\Ejercicio-Propuesto_3.exe.config
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio-Propuesto_3\bin\Debug\Ejercicio-Propuesto_3.exe
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio-Propuesto_3\bin\Debug\Ejercicio-Propuesto_3.pdb
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio-Propuesto_3\obj\Debug\Ejercicio-Propuesto_3.csproj.AssemblyReference.cache
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio-Propuesto_3\obj\Debug\Ejercicio-Propuesto_3.csproj.CoreCompileInputs.cache
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio-Propuesto_3\obj\Debug\Ejercicio-Propuesto_3.exe
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio-Propuesto_3\obj\Debug\Ejercicio-Propuesto_3.pdb

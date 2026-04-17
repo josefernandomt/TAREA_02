@@ -1,0 +1,7 @@
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_9\bin\Debug\Ejercicio_9.exe.config
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_9\bin\Debug\Ejercicio_9.exe
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_9\bin\Debug\Ejercicio_9.pdb
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_9\obj\Debug\Ejercicio_9.csproj.AssemblyReference.cache
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_9\obj\Debug\Ejercicio_9.csproj.CoreCompileInputs.cache
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_9\obj\Debug\Ejercicio_9.exe
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_9\obj\Debug\Ejercicio_9.pdb

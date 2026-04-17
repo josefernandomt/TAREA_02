@@ -1,0 +1,8 @@
+C:\Users\Usuario\Documents\TAREA-2\EJERCICIO_3\EJERCICIO_3\bin\Debug\EJERCICIO_3.exe.config
+C:\Users\Usuario\Documents\TAREA-2\EJERCICIO_3\EJERCICIO_3\bin\Debug\EJERCICIO_3.exe
+C:\Users\Usuario\Documents\TAREA-2\EJERCICIO_3\EJERCICIO_3\bin\Debug\EJERCICIO_3.pdb
+C:\Users\Usuario\Documents\TAREA-2\EJERCICIO_3\EJERCICIO_3\obj\Debug\EJERCICIO_3.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\TAREA-2\EJERCICIO_3\EJERCICIO_3\obj\Debug\EJERCICIO_3.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\TAREA-2\EJERCICIO_3\EJERCICIO_3\obj\Debug\EJERCICIO_3.exe
+C:\Users\Usuario\Documents\TAREA-2\EJERCICIO_3\EJERCICIO_3\obj\Debug\EJERCICIO_3.pdb
+C:\Users\Usuario\Documents\TAREA-2\EJERCICIO_3\EJERCICIO_3\obj\Debug\EJERCICIO_3.exe.config

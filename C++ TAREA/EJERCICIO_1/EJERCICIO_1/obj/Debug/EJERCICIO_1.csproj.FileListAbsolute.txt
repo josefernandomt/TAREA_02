@@ -1,0 +1,7 @@
+C:\Users\josef\OneDrive\Documentos\C++ TAREA\EJERCICIO_1\EJERCICIO_1\bin\Debug\EJERCICIO_1.exe.config
+C:\Users\josef\OneDrive\Documentos\C++ TAREA\EJERCICIO_1\EJERCICIO_1\bin\Debug\EJERCICIO_1.exe
+C:\Users\josef\OneDrive\Documentos\C++ TAREA\EJERCICIO_1\EJERCICIO_1\bin\Debug\EJERCICIO_1.pdb
+C:\Users\josef\OneDrive\Documentos\C++ TAREA\EJERCICIO_1\EJERCICIO_1\obj\Debug\EJERCICIO_1.csproj.AssemblyReference.cache
+C:\Users\josef\OneDrive\Documentos\C++ TAREA\EJERCICIO_1\EJERCICIO_1\obj\Debug\EJERCICIO_1.csproj.CoreCompileInputs.cache
+C:\Users\josef\OneDrive\Documentos\C++ TAREA\EJERCICIO_1\EJERCICIO_1\obj\Debug\EJERCICIO_1.exe
+C:\Users\josef\OneDrive\Documentos\C++ TAREA\EJERCICIO_1\EJERCICIO_1\obj\Debug\EJERCICIO_1.pdb

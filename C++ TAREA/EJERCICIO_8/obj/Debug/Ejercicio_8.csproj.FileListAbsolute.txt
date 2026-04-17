@@ -1,0 +1,7 @@
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_8\bin\Debug\Ejercicio_8.exe.config
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_8\bin\Debug\Ejercicio_8.exe
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_8\bin\Debug\Ejercicio_8.pdb
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_8\obj\Debug\Ejercicio_8.csproj.AssemblyReference.cache
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_8\obj\Debug\Ejercicio_8.csproj.CoreCompileInputs.cache
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_8\obj\Debug\Ejercicio_8.exe
+C:\Users\DEYNER\Desktop\tarea de programacion en c#\Ejercicio_8\obj\Debug\Ejercicio_8.pdb

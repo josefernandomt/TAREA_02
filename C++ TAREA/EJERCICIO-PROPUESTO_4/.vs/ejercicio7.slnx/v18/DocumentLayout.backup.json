@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KAREN\\OneDrive\\Documentos\\semana0003\\ejercicio7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86E39471-ABD4-43AB-AE76-5FC603C1C0A5}|ejercicio7\\ejercicio7.csproj|c:\\users\\karen\\onedrive\\documentos\\semana0003\\ejercicio7\\ejercicio7\\workflow1.xaml||{D4D9FCBC-B26A-4C41-AB9F-11FD2466829A}",
+      "RelativeMoniker": "D:0:0:{86E39471-ABD4-43AB-AE76-5FC603C1C0A5}|ejercicio7\\ejercicio7.csproj|solutionrelative:ejercicio7\\workflow1.xaml||{D4D9FCBC-B26A-4C41-AB9F-11FD2466829A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Workflow1.xaml",
+              "DocumentMoniker": "C:\\Users\\KAREN\\OneDrive\\Documentos\\semana0003\\ejercicio7\\ejercicio7\\Workflow1.xaml",
+              "RelativeDocumentMoniker": "ejercicio7\\Workflow1.xaml",
+              "ToolTip": "C:\\Users\\KAREN\\OneDrive\\Documentos\\semana0003\\ejercicio7\\ejercicio7\\Workflow1.xaml",
+              "RelativeToolTip": "ejercicio7\\Workflow1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T02:19:35.124Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
